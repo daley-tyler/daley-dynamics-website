@@ -1,5 +1,7 @@
 # Asset provenance
 
+## Original site assets
+
 | Asset                                   | Origin and inclusion basis                                                                                                                                                                                                                             |
 | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `public/assets/nature-hero.jpg`         | Tyler confirmed on 31 October 2026 that Codex generated the image and approved its inclusion. The original generation record was not located in the supplied project.                                                                                  |
@@ -15,3 +17,22 @@ The hero and brand provenance relies on the creator's confirmation, rather than 
 Michroma upstream: <https://github.com/googlefonts/Michroma-font>. The dependency package and font license retain their original attribution.
 
 Detailed professional case studies, summaries and diagrams are withheld while disclosure permission is unconfirmed. Their source remains in the original project outside this export.
+
+## Fieldwork artwork
+
+One built-in OpenAI ImageGen generation produced the original 1536 × 1024 artwork on 7 December 2026. The generated result ID is `exec-06f0b03a-51b9-4487-863b-37a4d3672dd1`. No reference image, logo, person or third-party photo was supplied. The image depicts a fictional setting and structure.
+
+| File                                       | Treatment                                        |    Size |
+| ------------------------------------------ | ------------------------------------------------ | ------: |
+| `public/assets/fieldwork-hero.webp`        | Large responsive still, 1440 × 960               |  70 KiB |
+| `public/assets/fieldwork-hero-medium.webp` | Reduced-size responsive still, 960 × 640         |  46 KiB |
+| `public/assets/fieldwork-hero-mobile.webp` | Art-directed crop centred on the glass structure |  42 KiB |
+| `public/assets/fieldwork-social.jpg`       | Social sharing crop, 1200 × 629                  | 134 KiB |
+
+The artwork is intended for the Daley Dynamics website, its design file and social sharing. OpenAI's Terms of Use assign output ownership to the customer as between the customer and OpenAI, to the extent permitted by law. The repository grants no separate reuse license. [OpenAI Terms of Use](https://openai.com/policies/row-terms-of-use/)
+
+The homepage and navigation use the original forest and logo artwork. The wide and portrait forest crops ship in AVIF and WebP. The social preview and WebP logo are derivatives of the same originals. The original PNG logo and favicon are preserved. The site keeps Michroma and its included license. Demonstration graphics are rendered from CSS and fictional data.
+
+### Generation prompt
+
+> Create a photorealistic wide landscape hero still for a premium New Zealand software engineering studio website. Quiet dark volcanic riverbed at blue hour with a distant misty forest valley, flowing water on black gravel, and a single monumental sculptural arch made of thick pale green optically clear ribbed glass. Architect-designed stepped asymmetrical portal with a large open center and a distinctly deliberate silhouette. The portal occupies the right 47 percent, completely contained within the central 85 percent height, realistically refracts the moss and mountain light, with thin silver edge highlights and subdued optical caustics. Camera at river level, editorial architectural photograph, subdued mineral sage and charcoal, foreground reflective wet stones. Keep the left 45 percent very dark and visually quiet for live web headline lettering, mist and water are enough. Atmospheric and believable. No words, graphics, frames, stars, humans, science fiction machinery, purple or blue saturation. Landscape 3:2 or wider.
