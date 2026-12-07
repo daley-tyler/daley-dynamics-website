@@ -130,6 +130,10 @@ dd {
   -webkit-backdrop-filter: blur(8px) saturate(1.12);
   backdrop-filter: blur(8px) saturate(1.12);
 }
+.page-home .header-inner {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
 .wordmark {
   display: inline-flex;
   align-items: center;
@@ -341,16 +345,27 @@ h3 + p {
   padding: clamp(18px, 4vw, 50px) clamp(14px, 3vw, 40px);
   border: 1px solid #ecfff9da;
   border-radius: 49% 51% 44% 56% / 44% 41% 59% 56%;
-  background:
-    radial-gradient(ellipse at 80% 89%, #b3f1d05c, transparent 38%),
-    linear-gradient(128deg, #f1fff793, #d5f2e025 29%, #d5f2e019 65%, #f7fff733);
+  --forest-reflection: image-set(
+    url('/assets/nature-hero-wide.avif') type('image/avif'),
+    url('/assets/nature-hero-wide.webp') type('image/webp')
+  );
+  background-color: #daeede70;
+  background-image:
+    radial-gradient(ellipse at 83% 85%, #dbffe467, transparent 45%),
+    linear-gradient(126deg, #effff1b8, #d8f2df60 39%, #e5f7ec78), var(--forest-reflection);
+  background-size:
+    cover,
+    cover,
+    auto 168%;
+  background-position:
+    center,
+    center,
+    79% 52%;
   box-shadow:
     inset 0 2px 7px #fff8,
     inset 10px 1px 19px #eefff475,
     inset -11px -8px 19px #28564966,
     0 24px 65px #0e332940;
-  -webkit-backdrop-filter: blur(2px) saturate(1.36) contrast(1.03);
-  backdrop-filter: blur(2px) saturate(1.36) contrast(1.03);
 }
 .glass-lens::before,
 .glass-lens::after {
@@ -1094,8 +1109,14 @@ h3 + p {
     font-size: 0.81rem;
   }
   .glass-lens {
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
+    --forest-reflection: image-set(
+      url('/assets/nature-hero-portrait.avif') type('image/avif'),
+      url('/assets/nature-hero-portrait.webp') type('image/webp')
+    );
+    background-position:
+      center,
+      center,
+      52% 78%;
     width: min(100%, 350px);
     justify-self: center;
   }
