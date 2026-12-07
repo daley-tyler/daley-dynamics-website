@@ -49,6 +49,8 @@ function showFieldErrors(enquiryForm, fieldErrors) {
     const name = fieldNameMap[field] || field;
     const controls = [...enquiryForm.querySelectorAll(`[name="${CSS.escape(name)}"]`)];
     if (!controls.length) return;
+    const disclosure = controls[0].closest('details');
+    if (disclosure) disclosure.open = true;
 
     const error = document.createElement('p');
     const errorId = `enquiry-error-${name.replace(/[^a-z0-9-]/gi, '-')}`;
@@ -67,7 +69,7 @@ function showFieldErrors(enquiryForm, fieldErrors) {
     });
 
     if (controls.length > 1) controls[0].closest('fieldset')?.append(error);
-    else controls[0].insertAdjacentElement('afterend', error);
+    else (controls[0].closest('label') ?? controls[0]).insertAdjacentElement('afterend', error);
     firstInvalid ??= controls[0];
   });
   firstInvalid?.focus();
@@ -91,7 +93,11 @@ export function initEnquiryForm(enquiryForm) {
 
   requestedHelp?.forEach((value) => {
     const option = enquiryForm.querySelector(`input[name="help"][value="${CSS.escape(value)}"]`);
-    if (option) option.checked = true;
+    if (option) {
+      option.checked = true;
+      const disclosure = option.closest('details');
+      if (disclosure) disclosure.open = true;
+    }
   });
 
   const startedAt = enquiryForm.querySelector('input[name="formStartedAt"]');
@@ -134,7 +140,7 @@ export function initEnquiryForm(enquiryForm) {
         setStatus(
           enquiryForm,
           'success',
-          'Thanks — your enquiry has been sent. Tyler will review what you shared and reply using the contact details above.',
+          'Thanks, your enquiry has been sent. Tyler will review it and reply using the contact details above.',
         );
         return;
       }

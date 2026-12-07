@@ -1,286 +1,163 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Start a Project | Daley Dynamics</title>
     <meta
       name="description"
-      content="Tell Daley Dynamics what is not working, what you want to improve, or what you are trying to build. No technical specification is required."
+      content="Tell Tyler Daley where your business workflow gets stuck and what you want to improve. Use the project guide or send an enquiry."
     />
     <meta name="theme-color" content="#dce9df" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="preload" as="image" href="/assets/nature-hero.jpg" fetchpriority="high" />
-    <link
-      rel="preload"
-      as="font"
-      type="font/woff2"
-      href="/node_modules/@fontsource/michroma/files/michroma-latin-400-normal.woff2"
-      crossorigin
+    <meta property="og:site_name" content="Daley Dynamics" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Start a Project | Daley Dynamics" />
+    <meta
+      property="og:description"
+      content="Tell Tyler Daley where your business workflow gets stuck and what you want to improve. Use the project guide or send an enquiry."
     />
-    <style>
-      html,
-      body {
-        background: #dce9df;
-      }
-      body {
-        margin: 0;
-        background: #dce9df url('/assets/nature-hero.jpg') center / cover fixed no-repeat;
-      }
-    </style>
-    <link rel="stylesheet" href="/src/styles.css" />
-    <link rel="stylesheet" href="/src/visual-system.css" />
-    <link rel="stylesheet" href="/src/phase2.css" />
-    <link rel="stylesheet" href="/src/core-pages.css" />
-    <title>Start a Project — Daley Dynamics</title>
-    <script>
-      document.documentElement.classList.replace('no-js', 'js');
-    </script>
+    <!-- site-metadata -->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <script type="module" src="/src/redesign.js"></script>
+    <script type="module" src="/src/project-guide.js"></script>
   </head>
-  <body class="core-page core-page--project">
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <div class="environment" aria-hidden="true">
-      <div class="environment__base"></div>
-      <div class="nature-foliage nature-foliage--far"></div>
-      <div class="nature-foliage nature-foliage--near"></div>
-      <div class="environment__wash"></div>
-    </div>
-
-    <header class="site-header" data-site-header>
-      <nav class="site-nav glass glass--nav" data-glass="nav" aria-label="Primary navigation">
-        <a class="brand" href="/" aria-label="Daley Dynamics, home">
-          <img
-            src="/assets/daley-dynamics-logo.png"
-            width="1400"
-            height="560"
-            alt="Daley Dynamics"
-          />
-        </a>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="primary-links"
-          data-menu-toggle
-        >
-          <span class="menu-toggle__label">Menu</span>
-          <span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
-        </button>
-        <div class="nav-links" id="primary-links" data-nav-links>
-          <a href="/work/">Work</a>
-          <a href="/capabilities/">Capabilities</a>
-          <a href="/about/">About</a>
-          <a
-            class="nav-cta glass glass--compact"
-            data-glass="compact"
-            href="/start-a-project/"
-            aria-current="page"
-            >Start a Project <span aria-hidden="true">↗</span></a
-          >
-        </div>
-      </nav>
-    </header>
-
+  <body class="">
+    <!-- site-header -->
     <main id="main-content">
-      <section class="core-hero project-page__hero" aria-labelledby="page-title">
-        <div class="core-hero__copy">
-          <p class="core-kicker">Project enquiry</p>
-          <h1 id="page-title">Start with the problem.</h1>
-          <p class="core-hero__summary">
-            You don’t need to know what technology you need. Describe what isn’t working, what needs
-            improving, or what you’re trying to build.
+      <section class="page-intro">
+        <div class="wrap">
+          <p class="eyebrow">Project enquiry</p>
+          <h1 id="page-title">Tell me what<br />needs to work better.</h1>
+          <p class="lead">
+            Describe where the work gets stuck or what you want people to be able to do.
           </p>
         </div>
-        <aside class="core-hero__aside glass glass--showcase" data-glass="showcase">
-          <p class="core-label">You do not need a technical specification</p>
-          <strong>Start with the situation.</strong>
-          <p>
-            A useful enquiry can begin with a recurring manual task, scattered files, difficult
-            data, unsuitable software, or the need for a proper internal server.
-          </p>
-        </aside>
       </section>
-
-      <section class="core-section project-page__section" aria-labelledby="form-title">
-        <div class="core-shell project-page__layout">
-          <div class="project-page__intro" data-reveal>
-            <p class="project-page__note">Secure project enquiry · email delivery</p>
-            <h2 id="form-title">Share enough context to make the problem clear.</h2>
-            <p>
-              Choose any categories that seem relevant. They are only a starting point, and you can
-              change or remove preselected options before sending the form.
+      <section class="section">
+        <div class="wrap editorial-split form-layout">
+          <div>
+            <p class="eyebrow">First conversation</p>
+            <h2>Start with what’s happening now.</h2>
+            <p class="muted">
+              Tell me who’s affected, what takes too long, or where the team has to work around a
+              system. You can leave the technical details open.
             </p>
-            <ul class="enquiry-examples" aria-label="Examples of useful enquiry starting points">
-              <li>“We do this manually every week.”</li>
-              <li>“Our files are spread across too many places.”</li>
-              <li>“We have the data but cannot get a useful answer.”</li>
-              <li>“Our current software does not fit how we work.”</li>
-              <li>“We need a proper internal server.”</li>
-              <li>“We think AI could help, but we’re not sure where.”</li>
-            </ul>
+            <section class="guide" aria-labelledby="guide-title" data-project-guide>
+              <h2 id="guide-title">Project guide</h2>
+              <p>Choose the closest problem and I’ll suggest where to start.</p>
+              <div class="guide-choices">
+                <a href="/start-a-project/?help=automation#form-title" data-guide-topic="automate"
+                  >Reduce manual work</a
+                ><a href="/start-a-project/?help=data#form-title" data-guide-topic="report"
+                  >Trust the numbers</a
+                ><a href="/start-a-project/?help=ai#form-title" data-guide-topic="knowledge"
+                  >Find information</a
+                ><a href="/start-a-project/?help=software#form-title" data-guide-topic="software"
+                  >Replace an awkward tool</a
+                ><a href="/start-a-project/?help=unsure#form-title" data-guide-topic="unsure"
+                  >Talk through a problem</a
+                >
+              </div>
+              <div data-guide-answer aria-live="polite" hidden></div>
+            </section>
           </div>
-
           <form
-            class="enquiry-form glass glass--content"
-            action="/api/enquiries"
-            method="post"
+            class="enquiry-form"
             data-enquiry-form
-            data-reveal
+            aria-labelledby="form-title"
+            aria-describedby="enquiry-note"
           >
-            <p class="form-note" id="enquiry-note">
-              Your details are used only to respond to this project enquiry.
+            <h2 id="form-title">Project details</h2>
+            <p class="form-hint" id="enquiry-note">
+              Name, organisation, email and a short description are required.
             </p>
-
+            <!-- showcase-notice -->
             <div class="form-trap" aria-hidden="true">
               <label
                 >Leave this field empty <input name="website" tabindex="-1" autocomplete="off"
               /></label>
             </div>
-            <input type="hidden" name="formStartedAt" value="" />
-
-            <fieldset class="form-group">
-              <legend>Contact</legend>
-              <div class="field-grid">
-                <label>Name <input name="name" autocomplete="name" required /></label>
-                <label
-                  >Company / Organisation
-                  <input name="company" autocomplete="organization" required
-                /></label>
-                <label
-                  >Email <input type="email" name="email" autocomplete="email" required
-                /></label>
-                <label
-                  >Phone <span>Optional</span><input type="tel" name="phone" autocomplete="tel"
-                /></label>
-              </div>
-            </fieldset>
-
-            <fieldset class="form-group">
-              <legend>Type of help</legend>
-              <div class="choice-grid">
-                <label
-                  ><input type="checkbox" name="help" value="software" /><span
-                    >Software / Internal Tool</span
-                  ></label
-                >
-                <label
-                  ><input type="checkbox" name="help" value="automation" /><span
-                    >Automation</span
-                  ></label
-                >
-                <label
-                  ><input type="checkbox" name="help" value="data" /><span
-                    >Data / Reporting / Analytics</span
-                  ></label
-                >
-                <label
-                  ><input type="checkbox" name="help" value="ai" /><span
-                    >AI / Knowledge System</span
-                  ></label
-                >
-                <label
-                  ><input type="checkbox" name="help" value="infrastructure" /><span
-                    >Server / Storage / Infrastructure</span
-                  ></label
-                >
-                <label
-                  ><input type="checkbox" name="help" value="improvement" /><span
-                    >Existing System Improvement</span
-                  ></label
-                >
-                <label
-                  ><input type="checkbox" name="help" value="unsure" /><span
-                    >Not Sure Yet</span
-                  ></label
-                >
-              </div>
-            </fieldset>
-
-            <div class="form-group form-group--text">
-              <label for="project-problem">What are you trying to solve or improve?</label>
-              <textarea
+            <input type="hidden" name="formStartedAt" />
+            <div class="form-row">
+              <label class="control"
+                >Name<input name="name" autocomplete="name" minlength="2" maxlength="100" required
+              /></label>
+              <label class="control"
+                >Organisation<input
+                  name="company"
+                  autocomplete="organization"
+                  minlength="2"
+                  maxlength="120"
+                  required
+              /></label>
+            </div>
+            <label class="control"
+              >Email<input name="email" type="email" autocomplete="email" maxlength="254" required
+            /></label>
+            <label class="control"
+              >What would you like to improve?<textarea
                 id="project-problem"
                 name="problem"
-                rows="6"
+                rows="5"
+                minlength="20"
+                maxlength="4000"
                 required
-                placeholder="We rebuild the same report manually every week."
               ></textarea>
-              <div class="field-grid">
-                <label
-                  >How does it work today? <span>Optional</span
-                  ><textarea name="current-process" rows="4"></textarea>
-                </label>
-                <label
-                  >What would a good result look like? <span>Optional</span
-                  ><textarea name="desired-result" rows="4"></textarea>
-                </label>
-              </div>
-            </div>
-
-            <fieldset class="form-group">
-              <legend>Project stage</legend>
-              <div class="stage-options">
-                <label
-                  ><input type="radio" name="stage" value="exploring" required /><span
-                    >Just exploring</span
-                  ></label
+              <small
+                >Share a few sentences about the work. Leave out confidential information.</small
+              ></label
+            >
+            <details class="more-fields" data-enquiry-more>
+              <summary>More project details <span class="muted">(optional)</span></summary>
+              <fieldset>
+                <legend>Where might you need help?</legend>
+                <label class="option"
+                  ><input name="help" type="checkbox" value="software" /> Custom software</label
+                ><label class="option"
+                  ><input name="help" type="checkbox" value="automation" /> Automation or
+                  integration</label
+                ><label class="option"
+                  ><input name="help" type="checkbox" value="data" /> Analytics or
+                  forecasting</label
+                ><label class="option"
+                  ><input name="help" type="checkbox" value="ai" /> AI or knowledge search</label
+                ><label class="option"
+                  ><input name="help" type="checkbox" value="infrastructure" />
+                  Infrastructure</label
+                ><label class="option"
+                  ><input name="help" type="checkbox" value="improvement" /> ERP or an existing
+                  system</label
+                ><label class="option"
+                  ><input name="help" type="checkbox" value="unsure" /> I’m not sure yet</label
                 >
-                <label
-                  ><input type="radio" name="stage" value="identified" /><span
-                    >I know what needs improving</span
-                  ></label
-                >
-                <label
-                  ><input type="radio" name="stage" value="existing" /><span
-                    >We already have a system that needs work</span
-                  ></label
-                >
-                <label
-                  ><input type="radio" name="stage" value="ready" /><span
-                    >Ready to start</span
-                  ></label
-                >
-              </div>
-            </fieldset>
-
-            <div class="form-actions">
-              <button
-                class="button glass glass--primary"
-                type="submit"
-                data-enquiry-submit
-                disabled
+              </fieldset>
+              <label class="control"
+                >Project stage<select name="stage">
+                  <option value="exploring">Just exploring</option>
+                  <option value="identified">I know what needs improving</option>
+                  <option value="existing">We have a system that needs work</option>
+                  <option value="ready">Ready to start</option>
+                </select></label
               >
-                <span data-submit-label>Send project enquiry</span>
-                <span aria-hidden="true">→</span>
-              </button>
-              <p tabindex="-1" role="status" aria-live="polite" data-form-status></p>
-            </div>
-            <noscript>
-              <p class="form-note">JavaScript is required to send this secure enquiry.</p>
-            </noscript>
+              <label class="control"
+                >Phone<input name="phone" type="tel" autocomplete="tel" maxlength="40"
+              /></label>
+            </details>
+            <p class="form-hint">
+              I’ll use these details to review and reply to your enquiry.
+              <a href="/privacy/">Read the privacy notice.</a>
+            </p>
+            <button class="button" type="submit" data-enquiry-submit disabled>
+              <span data-submit-label>Send project enquiry</span> <span aria-hidden="true">↗</span>
+            </button>
+            <p data-form-status aria-live="polite" tabindex="-1"></p>
+            <noscript><p>Enable JavaScript to send a project enquiry.</p></noscript>
           </form>
         </div>
       </section>
     </main>
-
-    <footer class="global-footer">
-      <div class="global-footer__brand">
-        <a class="brand" href="/" aria-label="Daley Dynamics, home">
-          <img
-            src="/assets/daley-dynamics-logo.png"
-            width="1400"
-            height="560"
-            alt="Daley Dynamics"
-          />
-        </a>
-        <p>Systems built around your business.</p>
-      </div>
-      <nav aria-label="Footer navigation">
-        <a href="/work/">Work</a><a href="/capabilities/">Capabilities</a>
-        <a href="/about/">About</a><a href="/start-a-project/">Start a Project</a>
-      </nav>
-      <a class="global-footer__top" href="#main-content">Back to top ↑</a>
-    </footer>
-
-    <script type="module" src="/src/core-page.js"></script>
+    <!-- site-footer -->
   </body>
 </html>
