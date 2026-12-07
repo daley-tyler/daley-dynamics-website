@@ -97,6 +97,7 @@ const routes = [
   '/capabilities/',
   '/work/',
   '/start-a-project/',
+  '/privacy/',
   '/work/business-server-knowledge-system/',
   '/work/operational-analytics/',
 ];
@@ -109,6 +110,8 @@ test('all routes, local links, fragments and built resources resolve', async () 
     assert.equal(response.status, 200, route);
     assert.match(response.headers.get('content-type'), /text\/html/);
     assert.equal(response.headers.get('cache-control'), 'no-cache');
+    assert.equal(response.headers.get('x-robots-tag'), 'noindex');
+    assert.match(response.headers.get('content-security-policy'), /frame-ancestors 'none'/);
     const html = await response.text();
     pages.set(route, html);
     assert.match(html, /<html[^>]+lang="en"/);
@@ -165,7 +168,14 @@ test('HEAD, missing files, malformed URLs and unsupported methods have correct r
   assert.equal(head.status, 200);
   assert.equal(await head.text(), '');
   assert.ok(Number(head.headers.get('content-length')) > 0);
-  assert.equal((await fetch(origin + '/missing-page/')).status, 404);
+  const missing = await fetch(origin + '/missing-page/');
+  assert.equal(missing.status, 404);
+  assert.match(await missing.text(), /That page moved/);
+  assert.equal((await fetch(origin + '/404.html')).status, 404);
+  const shortcut = await fetch(origin + '/capabilities?help=data', { redirect: 'manual' });
+  assert.equal(shortcut.status, 308);
+  assert.equal(shortcut.headers.get('location'), '/capabilities/?help=data');
+  assert.match(await (await fetch(origin + '/robots.txt')).text(), /User-agent: \*/);
   assert.equal((await fetch(origin + '/%zz')).status, 400);
   assert.equal((await fetch(origin + '/%2e%2e%2fpackage.json')).status, 403);
   assert.equal((await fetch(origin + '/.env.local')).status, 404);

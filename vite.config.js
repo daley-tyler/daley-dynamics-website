@@ -1,21 +1,88 @@
 import { resolve } from 'node:path';
-import { defineConfig } from 'vite';
+import process from 'node:process';
 
-export default defineConfig({
-  build: {
-    rollupOptions: {
-      input: {
-        home: resolve(import.meta.dirname, 'index.html'),
-        work: resolve(import.meta.dirname, 'work/index.html'),
-        serverKnowledge: resolve(
-          import.meta.dirname,
-          'work/business-server-knowledge-system/index.html',
+import { defineConfig } from 'vite';
+import { pages, productionOrigin, publicPaths } from './src/site-config.js';
+import { siteFooter, siteHeader } from './src/site-shell.js';
+
+export default defineConfig(({ command }) => {
+  const origin = command === 'build' ? productionOrigin(process.env.SITE_URL) : '';
+  return {
+    plugins: [
+      {
+        name: 'daley-site-html',
+        transformIndexHtml: {
+          order: 'pre',
+          handler(html, context) {
+            const path = context.path.replace(/index\.html$/, '');
+            const canonical = origin && publicPaths.includes(path) ? origin + path : '';
+            const socialImage = path.startsWith('/work/')
+              ? '/assets/fieldwork-social.jpg'
+              : '/assets/nature-social.jpg';
+            const metadata = canonical
+              ? [
+                  `<link rel="canonical" href="${canonical}" />`,
+                  `<meta property="og:url" content="${canonical}" />`,
+                  `<meta property="og:image" content="${origin}${socialImage}" />`,
+                ]
+              : [
+                  '<meta name="robots" content="noindex" />',
+                  `<meta property="og:image" content="${socialImage}" />`,
+                ];
+            if (path === '/') {
+              const schema = {
+                '@context': 'https://schema.org',
+                '@type': 'Organization',
+                name: 'Daley Dynamics',
+                ...(canonical && { url: canonical }),
+                founder: { '@type': 'Person', name: 'Tyler Daley' },
+              };
+              metadata.push(
+                `<script type="application/ld+json">${JSON.stringify(schema)}</script>`,
+              );
+            }
+            return html
+              .replace('<!-- site-metadata -->', metadata.join('\n'))
+              .replace(
+                '<!-- showcase-notice -->',
+                process.env.VITE_STATIC_SHOWCASE
+                  ? '<p class="showcase-notice">Enquiry submission is disabled in this temporary preview.</p>'
+                  : '',
+              )
+              .replace('<!-- site-header -->', () => siteHeader(path))
+              .replace('<!-- site-footer -->', () => siteFooter(path));
+          },
+        },
+        generateBundle() {
+          const robots = 'User-agent: *\nAllow: /\n';
+          this.emitFile({
+            type: 'asset',
+            fileName: 'robots.txt',
+            source: origin ? `${robots}Sitemap: ${origin}/sitemap.xml\n` : robots,
+          });
+          if (origin) {
+            const urls = publicPaths.map((path) => `  <url><loc>${origin}${path}</loc></url>`);
+            this.emitFile({
+              type: 'asset',
+              fileName: 'sitemap.xml',
+              source: [
+                '<?xml version="1.0" encoding="UTF-8"?>',
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+                ...urls,
+                '</urlset>',
+                '',
+              ].join('\n'),
+            });
+          }
+        },
+      },
+    ],
+    build: {
+      rollupOptions: {
+        input: Object.fromEntries(
+          Object.entries(pages).map(([name, file]) => [name, resolve(import.meta.dirname, file)]),
         ),
-        operationalAnalytics: resolve(import.meta.dirname, 'work/operational-analytics/index.html'),
-        capabilities: resolve(import.meta.dirname, 'capabilities/index.html'),
-        about: resolve(import.meta.dirname, 'about/index.html'),
-        startProject: resolve(import.meta.dirname, 'start-a-project/index.html'),
       },
     },
-  },
+  };
 });
