@@ -6,14 +6,14 @@
     <meta name="theme-color" content="#000000" />
     <meta
       name="description"
-      content="Tyler Daley is a software and systems engineer who builds the servers, AI search, tools and analysis that let a business use AI on its own data."
+      content="Tyler Daley is a software and systems engineer who builds servers by hand, plus the AI search, machine learning, tools and analysis that let a business use AI on its own data."
     />
     <meta property="og:site_name" content="Tyler Daley" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="About | Tyler Daley" />
     <meta
       property="og:description"
-      content="Tyler Daley is a software and systems engineer who builds the servers, AI search, tools and analysis that let a business use AI on its own data."
+      content="Tyler Daley is a software and systems engineer who builds servers by hand, plus the AI search, machine learning, tools and analysis that let a business use AI on its own data."
     />
     <!-- site-metadata -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -57,8 +57,8 @@
           <p class="lede">
             I’m a software and systems engineer with a computer science degree and a minor in
             statistics. I work across the whole stack a business needs to trust AI: the server its
-            files live on, the search that finds them, the tools people use, and the analysis that
-            turns its data into decisions.
+            files live on, which I build by hand, the search that finds them, the tools and machine
+            learning people use, and the analysis that turns its data into decisions.
           </p>
           <div class="actions">
             <a class="btn btn-primary liquid-glass liquid-glass--strong" href="/#contact"
@@ -175,45 +175,238 @@
         </div>
       </section>
 
-      <section class="rule" aria-labelledby="projects-title">
+      <section class="rule" id="hardware" aria-labelledby="hardware-title">
+        <div class="wrap split" data-reveal>
+          <div>
+            <h2 id="hardware-title">I build the servers, <em>not just set them up.</em></h2>
+            <p class="lede flush">
+              Most IT help starts once the machine is already in the room. I start a step earlier:
+              choosing the parts for the job, assembling the hardware by hand, then installing and
+              configuring everything that runs on it.
+            </p>
+            <svg class="build-art" viewBox="0 0 360 200" aria-hidden="true">
+              <rect class="chassis" x="10" y="20" width="340" height="160" rx="10" />
+              <g class="part">
+                <rect x="26" y="36" width="64" height="24" rx="4" />
+                <rect x="26" y="68" width="64" height="24" rx="4" />
+                <rect x="26" y="100" width="64" height="24" rx="4" />
+                <rect x="26" y="132" width="64" height="24" rx="4" />
+              </g>
+              <g class="lit">
+                <circle cx="80" cy="48" r="2.5" />
+                <circle cx="80" cy="80" r="2.5" />
+                <circle cx="80" cy="112" r="2.5" />
+                <circle cx="80" cy="144" r="2.5" />
+              </g>
+              <rect class="board" x="108" y="36" width="160" height="128" rx="6" />
+              <rect class="part" x="126" y="58" width="48" height="48" rx="5" />
+              <rect class="lit" x="140" y="72" width="20" height="20" rx="3" />
+              <g class="part">
+                <rect x="190" y="50" width="8" height="72" rx="2" />
+                <rect x="204" y="50" width="8" height="72" rx="2" />
+                <rect x="218" y="50" width="8" height="72" rx="2" />
+                <rect x="232" y="50" width="8" height="72" rx="2" />
+              </g>
+              <path class="trace" d="M126 130h112M126 144h80M174 82h16" />
+              <g class="part">
+                <circle cx="310" cy="64" r="24" />
+                <circle cx="310" cy="136" r="24" />
+              </g>
+              <g class="trace">
+                <path d="M310 46v36M292 64h36M310 118v36M292 136h36" />
+              </g>
+            </svg>
+          </div>
+          <ul class="ticks">
+            <li>Parts chosen for the workload: processor, memory, drives and redundancy</li>
+            <li>The machine assembled, cabled and tested by hand</li>
+            <li>Ubuntu Server installed, with ZFS storage for the company’s files</li>
+            <li>Shared drives, per-person permissions and secure remote access</li>
+            <li>Automated backups, health checks and written recovery steps</li>
+            <li>The same server ready to run private AI search on the business’s own data</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="rule" id="projects" aria-labelledby="projects-title">
         <div class="wrap">
           <div class="section-head" data-reveal>
-            <h2 id="projects-title">Things I’ve built along the way.</h2>
-            <p>University projects that shaped how I build now.</p>
+            <h2 id="projects-title">Projects on GitHub.</h2>
+            <p>
+              Machine learning written from the maths up, full-stack apps, data tools and games.
+              Each one has its source, tests and an honest note of its limits.
+              <a class="inline-link" href="https://github.com/daley-tyler">See them on GitHub ↗</a>
+            </p>
           </div>
-          <ul class="cards">
-            <li class="card liquid-glass" data-reveal>
-              <span class="card-no">Capstone</span>
-              <h3>A full-stack course planner</h3>
-              <p>
-                A web application for planning university schedules, with course search, schedule
-                planning, a backend API and scripts that collect the course data.
-              </p>
-              <ul class="tags">
-                <li class="liquid-glass">React</li>
-                <li class="liquid-glass">Java</li>
-                <li class="liquid-glass">Spring Boot</li>
-                <li class="liquid-glass">PostgreSQL</li>
-                <li class="liquid-glass">Docker</li>
-                <li class="liquid-glass">GitLab CI/CD</li>
-              </ul>
-            </li>
-            <li class="card liquid-glass" data-reveal>
+
+          <div class="feature feature--static liquid-glass" data-reveal>
+            <div>
               <span class="card-no">Machine learning</span>
-              <h3>Speech emotion recognition</h3>
-              <p>
-                Machine learning algorithms implemented from first principles, then a classifier
-                tested on both recording-level and speaker-independent splits to see how well it
-                generalises.
+              <h3 class="feature-title">Machine learning, from the maths up.</h3>
+              <p class="lede flush">
+                I’ve written classifiers, a neural network, PCA and clustering by hand in NumPy,
+                built semantic search that cites its sources, and used computer vision and speech
+                recognition to control software with gestures and voice.
               </p>
-              <ul class="tags">
-                <li class="liquid-glass">Python</li>
-                <li class="liquid-glass">NumPy</li>
-                <li class="liquid-glass">KNN</li>
-                <li class="liquid-glass">SVMs</li>
-                <li class="liquid-glass">Neural networks</li>
-                <li class="liquid-glass">PCA</li>
-              </ul>
+            </div>
+            <ul class="figures" aria-label="Machine learning project scale">
+              <li>
+                <span class="figure">6</span
+                ><span class="label">kinds of classifier written from scratch in NumPy</span>
+              </li>
+              <li>
+                <span class="figure">1,440</span
+                ><span class="label">speech recordings classified by emotion</span>
+              </li>
+              <li>
+                <span class="figure">724</span
+                ><span class="label">acoustic features extracted from each recording</span>
+              </li>
+              <li>
+                <span class="figure">78</span
+                ><span class="label">automated tests across the two main ML projects</span>
+              </li>
+            </ul>
+          </div>
+
+          <ul class="cards">
+            <li data-reveal>
+              <a
+                class="card liquid-glass"
+                href="https://github.com/daley-tyler/speech-emotion-recognition"
+              >
+                <span class="card-no">Machine learning</span>
+                <h3>Speech emotion recognition</h3>
+                <p>
+                  Logistic regression, KNN, naive Bayes, an SVM, decision trees and a neural
+                  network, all written in NumPy, then used to read emotion from speech. Tested on
+                  voices it has never heard, not only familiar ones.
+                </p>
+                <ul class="tags">
+                  <li class="liquid-glass">NumPy</li>
+                  <li class="liquid-glass">Audio features</li>
+                  <li class="liquid-glass">Cross-validation</li>
+                  <li class="liquid-glass">PCA</li>
+                </ul>
+                <span class="card-more">View on GitHub ↗</span></a
+              >
+            </li>
+            <li data-reveal>
+              <a
+                class="card liquid-glass"
+                href="https://github.com/daley-tyler/article-retrieval-chatbot"
+              >
+                <span class="card-no">Machine learning</span>
+                <h3>Article retrieval chatbot</h3>
+                <p>
+                  Semantic search with MiniLM embeddings that answers with a cited sentence from the
+                  source, or refuses when the documents don’t support an answer. The same idea sits
+                  behind the knowledge assistants I build.
+                </p>
+                <ul class="tags">
+                  <li class="liquid-glass">PyTorch</li>
+                  <li class="liquid-glass">Sentence embeddings</li>
+                  <li class="liquid-glass">Semantic search</li>
+                </ul>
+                <span class="card-more">View on GitHub ↗</span></a
+              >
+            </li>
+            <li data-reveal>
+              <a class="card liquid-glass" href="https://github.com/daley-tyler/jarvis-interface">
+                <span class="card-no">Computer vision &amp; speech</span>
+                <h3>JARVIS interface</h3>
+                <p>
+                  Hand-gesture and voice control for an interactive display: MediaPipe hand tracking
+                  for pinch gestures, local Whisper speech recognition and a safe command router.
+                </p>
+                <ul class="tags">
+                  <li class="liquid-glass">MediaPipe</li>
+                  <li class="liquid-glass">Whisper</li>
+                  <li class="liquid-glass">TouchDesigner</li>
+                </ul>
+                <span class="card-more">View on GitHub ↗</span></a
+              >
+            </li>
+          </ul>
+
+          <h3 class="subhead" data-reveal>More projects</h3>
+          <ul class="cards five">
+            <li data-reveal>
+              <a
+                class="card liquid-glass"
+                href="https://github.com/daley-tyler/university-course-planner"
+              >
+                <span class="card-no">Full stack · Capstone</span>
+                <h3>University course planner</h3>
+                <p>
+                  Course search, degree requirements and drag-and-drop semester plans, with a Spring
+                  Boot API and PostgreSQL behind a React interface.
+                </p>
+                <ul class="tags">
+                  <li class="liquid-glass">React</li>
+                  <li class="liquid-glass">TypeScript</li>
+                  <li class="liquid-glass">Spring Boot</li>
+                  <li class="liquid-glass">Docker</li>
+                </ul>
+                <span class="card-more">View on GitHub ↗</span></a
+              >
+            </li>
+            <li data-reveal>
+              <a
+                class="card liquid-glass"
+                href="https://github.com/daley-tyler/isometric-strategy-game"
+              >
+                <span class="card-no">Simulation · Game AI</span>
+                <h3>Isometric strategy game</h3>
+                <p>
+                  City building and combat on one generated map, against an AI opponent that plays
+                  by the same economic rules, with pathfinding and validated saves.
+                </p>
+                <ul class="tags">
+                  <li class="liquid-glass">Godot</li>
+                  <li class="liquid-glass">GDScript</li>
+                  <li class="liquid-glass">Pathfinding</li>
+                </ul>
+                <span class="card-more">View on GitHub ↗</span></a
+              >
+            </li>
+            <li data-reveal>
+              <a
+                class="card liquid-glass"
+                href="https://github.com/daley-tyler/global-heritage-explorer"
+              >
+                <span class="card-no">Data visualisation</span>
+                <h3>Global heritage explorer</h3>
+                <p>
+                  An interactive map and charts for exploring UNESCO World Heritage records by
+                  region, category and year.
+                </p>
+                <ul class="tags">
+                  <li class="liquid-glass">R Shiny</li>
+                  <li class="liquid-glass">Leaflet</li>
+                  <li class="liquid-glass">ggplot2</li>
+                </ul>
+                <span class="card-more">View on GitHub ↗</span></a
+              >
+            </li>
+            <li data-reveal>
+              <a
+                class="card liquid-glass"
+                href="https://github.com/daley-tyler/daley-dynamics-website"
+              >
+                <span class="card-no">Web</span>
+                <h3>This website</h3>
+                <p>
+                  Hand-built with Vite and WebGL, with a tested Node.js backend for the enquiry
+                  form.
+                </p>
+                <ul class="tags">
+                  <li class="liquid-glass">JavaScript</li>
+                  <li class="liquid-glass">WebGL</li>
+                  <li class="liquid-glass">Node.js</li>
+                </ul>
+                <span class="card-more">View on GitHub ↗</span></a
+              >
             </li>
             <li class="card liquid-glass" data-reveal>
               <span class="card-no">Systems</span>
@@ -225,8 +418,6 @@
               <ul class="tags">
                 <li class="liquid-glass">C++</li>
                 <li class="liquid-glass">Concurrency</li>
-                <li class="liquid-glass">Multithreading</li>
-                <li class="liquid-glass">Inter-process communication</li>
               </ul>
             </li>
           </ul>
@@ -243,6 +434,7 @@
             <div data-reveal>
               <h3>Systems &amp; infrastructure</h3>
               <ul class="tags">
+                <li class="liquid-glass">Server hardware &amp; assembly</li>
                 <li class="liquid-glass">Linux / Ubuntu Server</li>
                 <li class="liquid-glass">ZFS</li>
                 <li class="liquid-glass">Samba / SMB</li>
@@ -265,8 +457,13 @@
                 <li class="liquid-glass">Semantic and vector search</li>
                 <li class="liquid-glass">BGE-M3</li>
                 <li class="liquid-glass">SQLite FTS5</li>
+                <li class="liquid-glass">Machine learning</li>
                 <li class="liquid-glass">scikit-learn</li>
                 <li class="liquid-glass">PyTorch</li>
+                <li class="liquid-glass">Sentence transformers</li>
+                <li class="liquid-glass">Computer vision</li>
+                <li class="liquid-glass">MediaPipe</li>
+                <li class="liquid-glass">Whisper</li>
                 <li class="liquid-glass">Databricks</li>
               </ul>
             </div>
@@ -279,10 +476,13 @@
                 <li class="liquid-glass">R</li>
                 <li class="liquid-glass">SAS</li>
                 <li class="liquid-glass">JavaScript</li>
+                <li class="liquid-glass">TypeScript</li>
                 <li class="liquid-glass">React</li>
                 <li class="liquid-glass">HTML / CSS</li>
                 <li class="liquid-glass">REST APIs</li>
                 <li class="liquid-glass">Spring Boot</li>
+                <li class="liquid-glass">Godot</li>
+                <li class="liquid-glass">GitHub Actions</li>
                 <li class="liquid-glass">GitLab CI/CD</li>
               </ul>
             </div>
