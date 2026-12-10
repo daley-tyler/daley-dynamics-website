@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" preserveAspectRatio="none">
+  <defs>
+    <radialGradient id="blue"><stop stop-color="#4266ef"/><stop offset="1" stop-color="#7095ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="violet"><stop stop-color="#7751c9"/><stop offset="1" stop-color="#ae8eee" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cyan"><stop stop-color="#62dce4"/><stop offset="1" stop-color="#7be4e8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="amber"><stop stop-color="#f0bd7e"/><stop offset="1" stop-color="#f8d2a6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="#f8f7f4" d="M0 0h1440v900H0z"/>
+  <ellipse cx="1015" cy="105" rx="635" ry="435" fill="url(#blue)"/>
+  <ellipse cx="1170" cy="445" rx="535" ry="455" fill="url(#violet)"/>
+  <ellipse cx="1260" cy="680" rx="485" ry="420" fill="url(#blue)"/>
+  <ellipse cx="935" cy="435" rx="200" ry="420" transform="rotate(38 935 435)" fill="url(#cyan)"/>
+  <ellipse cx="810" cy="575" rx="180" ry="345" transform="rotate(43 810 575)" fill="url(#amber)"/>
+  <ellipse cx="455" cy="780" rx="375" ry="220" fill="url(#violet)" opacity=".48"/>
+</svg>

@@ -1,0 +1,46 @@
+# Render Blueprint: one Node web service that serves the built site and POST /api/enquiries.
+# Starter (paid) because Render's free web services block outbound SMTP ports 465 and 587,
+# which the enquiry form needs. The region cannot be changed after the service is created.
+# Values marked sync: false are entered in the Render Dashboard when the Blueprint is first
+# applied; they never live in this file. See docs/deployment.md for the launch steps.
+services:
+  - type: web
+    name: tyler-daley-website
+    runtime: node
+    region: singapore
+    plan: starter
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: '22'
+      # Listen on all interfaces; Render supplies PORT.
+      - key: HOST
+        value: 0.0.0.0
+      # Render's proxy terminates TLS and sets X-Forwarded-Proto.
+      - key: TRUST_PROXY
+        value: 'true'
+      # The confirmed HTTPS origin, e.g. https://tyler-daley-website.onrender.com or the
+      # custom domain. Used at build time (canonical links, sitemap) and at run time.
+      - key: SITE_URL
+        sync: false
+      # The same origin as SITE_URL (comma-separate any extra approved origins).
+      - key: ENQUIRY_ALLOWED_ORIGINS
+        sync: false
+      - key: SMTP_HOST
+        sync: false
+      # 465 with SMTP_SECURE=true, or 587 with SMTP_SECURE=false. Port 25 is blocked.
+      - key: SMTP_PORT
+        sync: false
+      - key: SMTP_SECURE
+        sync: false
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: ENQUIRY_TO_EMAIL
+        sync: false
+      - key: ENQUIRY_FROM_EMAIL
+        sync: false

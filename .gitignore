@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+.sites-runtime/
+
+
+# Private client handoff notes
+docs/handoff/
+
+# MotionSites skill: example designs and media are licensed for use, not redistribution
+.claude/skills/motionsites-web-builder/

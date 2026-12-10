@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en-NZ">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Tyler Daley is a software and systems engineer who builds the servers, AI search, tools and analysis that let a business use AI on its own data."
+    />
+    <meta property="og:site_name" content="Tyler Daley" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="About | Tyler Daley" />
+    <meta
+      property="og:description"
+      content="Tyler Daley is a software and systems engineer who builds the servers, AI search, tools and analysis that let a business use AI on its own data."
+    />
+    <!-- site-metadata -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <title>About | Tyler Daley</title>
+    <link rel="stylesheet" href="/src/still-page.css" />
+    <script type="module" src="/src/still-page.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="bar">
+      <a class="logo" href="/" aria-label="Tyler Daley, overview"><!-- site-logo --></a>
+      <nav aria-label="Main navigation">
+        <a class="nav-link liquid-glass" href="/">Overview</a>
+        <a class="nav-link liquid-glass" href="/services/">Services</a>
+        <a class="nav-link liquid-glass" href="/data-analytics/">Data &amp; analytics</a>
+        <a class="nav-link liquid-glass" href="/about/" aria-current="page">About</a>
+      </nav>
+      <details class="menu">
+        <summary class="liquid-glass">Menu</summary>
+        <nav class="menu-panel liquid-glass" aria-label="Menu">
+          <a href="/">Overview</a>
+          <a href="/services/">Services</a>
+          <a href="/data-analytics/">Data &amp; analytics</a>
+          <a href="/about/" aria-current="page">About</a>
+        </nav>
+      </details>
+      <a class="btn btn-solid bar-cta" href="/#contact">Let’s talk</a>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="page-hero page-hero--portrait wrap">
+        <div>
+          <p class="crumb"><a href="/">Overview</a><span>/</span>About</p>
+          <h1>
+            Hi, I’m Tyler. <em>I build the systems that let a business use AI and its own data.</em>
+          </h1>
+          <p class="lede">
+            I’m a software and systems engineer with a computer science degree and a minor in
+            statistics. I work across the whole stack a business needs to trust AI: the server its
+            files live on, the search that finds them, the tools people use, and the analysis that
+            turns its data into decisions.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary liquid-glass liquid-glass--strong" href="/#contact"
+              >Let’s talk about your business</a
+            >
+            <a class="btn liquid-glass" href="#experience">See my experience</a>
+          </div>
+        </div>
+        <figure class="portrait liquid-glass">
+          <b aria-hidden="true">TD</b>
+          <figcaption>Portrait to come</figcaption>
+        </figure>
+      </section>
+
+      <section class="rule">
+        <div class="wrap split" data-reveal>
+          <p class="statement">Understand the work before choosing the tools.</p>
+          <div class="prose">
+            <p>
+              I like problems that sit between teams or systems. A report might need changes in how
+              an order is recorded. An AI assistant is only as useful as the documents behind it,
+              and only as safe as the server and permissions those documents live on.
+            </p>
+            <p>
+              So I start with the current workflow, where it breaks down and what would help the
+              people doing it. That tells me which parts need custom software and which can work
+              with tools the business already has.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="rule" id="experience" aria-labelledby="experience-title">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <h2 id="experience-title">Where I’ve been working.</h2>
+            <p>
+              Two roles running side by side, built on a degree in computer science and statistics.
+            </p>
+          </div>
+          <ol class="rows">
+            <li class="row dated" data-reveal>
+              <span class="when">2026 – now</span>
+              <div class="row-title">
+                <h3>Software &amp; Systems Engineer</h3>
+                <p class="where">A manufacturing and supply business · Auckland, New Zealand</p>
+                <p>
+                  Building the foundation that lets the business use AI on its own information, then
+                  the tools that sit on top of it.
+                </p>
+                <ul class="figures mini" aria-label="Knowledge search scale">
+                  <li>
+                    <span class="figure">7,208</span><span class="label">documents indexed</span>
+                  </li>
+                  <li>
+                    <span class="figure">510,000+</span
+                    ><span class="label">searchable passages</span>
+                  </li>
+                </ul>
+              </div>
+              <ul class="ticks">
+                <li>
+                  An Ubuntu Server platform that centralises company files on ZFS storage, shared
+                  over SMB
+                </li>
+                <li>Access controlled through Linux group permissions</li>
+                <li>Automated archive, backup and recovery workflows</li>
+                <li>
+                  A permission-aware AI search over the company’s documents, used by staff through a
+                  custom extension for Claude
+                </li>
+                <li>Built with BGE-M3 embeddings, SQLite FTS5, FastAPI and PostgreSQL</li>
+                <li>Quoting, drawing and business-numbers tools on the same foundation</li>
+              </ul>
+            </li>
+            <li class="row dated" data-reveal>
+              <span class="when">2026 – now</span>
+              <div class="row-title">
+                <h3>Freelance Data Analyst &amp; Software Developer</h3>
+                <p class="where">A warehouse automation company · Melbourne, Australia</p>
+                <p>
+                  Turning large operational datasets into the evidence behind warehouse automation
+                  decisions.
+                </p>
+                <a class="text-more" href="/work/warehouse-analytics/">Read the case study →</a>
+              </div>
+              <ul class="ticks">
+                <li>A reusable warehouse analytics application in Python and PySide6</li>
+                <li>Validation of millions of operational records</li>
+                <li>Automated order and SKU profiling</li>
+                <li>SKU velocity, Pareto concentration and product affinity analysis</li>
+                <li>Cube and pallet requirements, and automation candidate ranges</li>
+                <li>Decision-ready Excel reports across average and peak periods</li>
+              </ul>
+            </li>
+            <li class="row dated" data-reveal>
+              <span class="when">2022 – 2026</span>
+              <div class="row-title">
+                <h3>BSc Computer Science, minor in Statistical Methods</h3>
+                <p class="where">Miami University · Oxford, Ohio</p>
+                <p>
+                  A grounding in software, systems and statistics, with the analysis side as
+                  deliberate as the engineering.
+                </p>
+              </div>
+              <ul class="ticks">
+                <li>Redhawk Excellence Scholarship</li>
+                <li>Named to the Dean’s List</li>
+                <li>Capstone: a full-stack course planner</li>
+                <li>Machine learning and systems programming coursework</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="rule" aria-labelledby="projects-title">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <h2 id="projects-title">Things I’ve built along the way.</h2>
+            <p>University projects that shaped how I build now.</p>
+          </div>
+          <ul class="cards">
+            <li class="card liquid-glass" data-reveal>
+              <span class="card-no">Capstone</span>
+              <h3>A full-stack course planner</h3>
+              <p>
+                A web application for planning university schedules, with course search, schedule
+                planning, a backend API and scripts that collect the course data.
+              </p>
+              <ul class="tags">
+                <li class="liquid-glass">React</li>
+                <li class="liquid-glass">Java</li>
+                <li class="liquid-glass">Spring Boot</li>
+                <li class="liquid-glass">PostgreSQL</li>
+                <li class="liquid-glass">Docker</li>
+                <li class="liquid-glass">GitLab CI/CD</li>
+              </ul>
+            </li>
+            <li class="card liquid-glass" data-reveal>
+              <span class="card-no">Machine learning</span>
+              <h3>Speech emotion recognition</h3>
+              <p>
+                Machine learning algorithms implemented from first principles, then a classifier
+                tested on both recording-level and speaker-independent splits to see how well it
+                generalises.
+              </p>
+              <ul class="tags">
+                <li class="liquid-glass">Python</li>
+                <li class="liquid-glass">NumPy</li>
+                <li class="liquid-glass">KNN</li>
+                <li class="liquid-glass">SVMs</li>
+                <li class="liquid-glass">Neural networks</li>
+                <li class="liquid-glass">PCA</li>
+              </ul>
+            </li>
+            <li class="card liquid-glass" data-reveal>
+              <span class="card-no">Systems</span>
+              <h3>A multithreaded prime sieve</h3>
+              <p>
+                A C++ program that validates its input and divides the work across threads, using
+                data-parallel design and custom thread management.
+              </p>
+              <ul class="tags">
+                <li class="liquid-glass">C++</li>
+                <li class="liquid-glass">Concurrency</li>
+                <li class="liquid-glass">Multithreading</li>
+                <li class="liquid-glass">Inter-process communication</li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="rule" aria-labelledby="toolkit-title">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <h2 id="toolkit-title">My toolkit.</h2>
+            <p>Chosen to fit the job, not the other way round.</p>
+          </div>
+          <div class="toolkit">
+            <div data-reveal>
+              <h3>Systems &amp; infrastructure</h3>
+              <ul class="tags">
+                <li class="liquid-glass">Linux / Ubuntu Server</li>
+                <li class="liquid-glass">ZFS</li>
+                <li class="liquid-glass">Samba / SMB</li>
+                <li class="liquid-glass">SSH</li>
+                <li class="liquid-glass">Git</li>
+                <li class="liquid-glass">Docker</li>
+                <li class="liquid-glass">PostgreSQL</li>
+                <li class="liquid-glass">FastAPI</li>
+              </ul>
+            </div>
+            <div data-reveal>
+              <h3>Data &amp; AI</h3>
+              <ul class="tags">
+                <li class="liquid-glass">Python</li>
+                <li class="liquid-glass">pandas</li>
+                <li class="liquid-glass">NumPy</li>
+                <li class="liquid-glass">SQL</li>
+                <li class="liquid-glass">Excel</li>
+                <li class="liquid-glass">RAG</li>
+                <li class="liquid-glass">Semantic and vector search</li>
+                <li class="liquid-glass">BGE-M3</li>
+                <li class="liquid-glass">SQLite FTS5</li>
+                <li class="liquid-glass">scikit-learn</li>
+                <li class="liquid-glass">PyTorch</li>
+                <li class="liquid-glass">Databricks</li>
+              </ul>
+            </div>
+            <div data-reveal>
+              <h3>Development</h3>
+              <ul class="tags">
+                <li class="liquid-glass">Java</li>
+                <li class="liquid-glass">C++</li>
+                <li class="liquid-glass">Bash</li>
+                <li class="liquid-glass">R</li>
+                <li class="liquid-glass">SAS</li>
+                <li class="liquid-glass">JavaScript</li>
+                <li class="liquid-glass">React</li>
+                <li class="liquid-glass">HTML / CSS</li>
+                <li class="liquid-glass">REST APIs</li>
+                <li class="liquid-glass">Spring Boot</li>
+                <li class="liquid-glass">GitLab CI/CD</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="rule" aria-labelledby="believe-title">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <h2 id="believe-title">What I hold to.</h2>
+            <p>The unglamorous parts are what make AI safe to rely on.</p>
+          </div>
+          <ul class="cards">
+            <li class="card liquid-glass" data-reveal>
+              <span class="card-no">01</span>
+              <h3>Your data stays yours</h3>
+              <p>
+                AI is connected to your files, figures and rules on systems you control, with access
+                enforced by those systems.
+              </p>
+            </li>
+            <li class="card liquid-glass" data-reveal>
+              <span class="card-no">02</span>
+              <h3>People approve what matters</h3>
+              <p>
+                Quotes, drawings and anything else that leaves the business are drafts until a
+                person has checked them.
+              </p>
+            </li>
+            <li class="card liquid-glass" data-reveal>
+              <span class="card-no">03</span>
+              <h3>Built to be looked after</h3>
+              <p>
+                Permissions, backups, documentation and training are part of the work, not an
+                afterthought.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="rule" aria-labelledby="process-title">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <h2 id="process-title">How a project runs.</h2>
+            <p>From the first question to a working system, in small steps you can see.</p>
+          </div>
+          <ul class="cards">
+            <li class="card liquid-glass" data-reveal>
+              <span class="card-no">01</span>
+              <h3>Understand</h3>
+              <p>
+                Walk through the current work with the people who do it, and agree on what needs to
+                improve.
+              </p>
+            </li>
+            <li class="card liquid-glass" data-reveal>
+              <span class="card-no">02</span>
+              <h3>Design</h3>
+              <p>Sketch the smallest useful version and agree how the team will judge it.</p>
+            </li>
+            <li class="card liquid-glass" data-reveal>
+              <span class="card-no">03</span>
+              <h3>Build</h3>
+              <p>Work in small increments so people can see and try what’s changing.</p>
+            </li>
+            <li class="card liquid-glass" data-reveal>
+              <span class="card-no">04</span>
+              <h3>Validate</h3>
+              <p>
+                Check the system against real workflows, awkward inputs and the agreed measures.
+              </p>
+            </li>
+            <li class="card liquid-glass" data-reveal>
+              <span class="card-no">05</span>
+              <h3>Deploy</h3>
+              <p>Plan the cutover, access, backups and a way to recover if something goes wrong.</p>
+            </li>
+            <li class="card liquid-glass" data-reveal>
+              <span class="card-no">06</span>
+              <h3>Improve</h3>
+              <p>
+                Review how the system is used, train the team and decide what’s worth changing next.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="closing">
+        <div class="wrap" data-reveal>
+          <h2>What would you hand to AI if you could trust it?</h2>
+          <p class="lede">
+            Tell me about the work that eats your team’s time. I’ll reply with whether AI can help,
+            and how I’d approach it.
+          </p>
+          <div class="actions">
+            <a class="btn btn-primary liquid-glass liquid-glass--strong" href="/#contact"
+              >Let’s talk about your business</a
+            >
+            <a class="btn liquid-glass" href="/">Back to the overview</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 Tyler Daley</span>
+      <nav aria-label="Footer">
+        <a href="/">Overview</a>
+        <a href="/services/">Services</a>
+        <a href="/data-analytics/">Data &amp; analytics</a>
+        <a href="/about/" aria-current="page">About</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+    </footer>
+  </body>
+</html>

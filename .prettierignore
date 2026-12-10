@@ -1,0 +1,12 @@
+dist/
+node_modules/
+DALEY_DYNAMICS_LOGO.png
+public/assets/
+public/favicon.png
+BRAND_NOTES.md
+CODEX_BOOTSTRAP_PROMPT.md
+CONTENT_DRAFT.md
+IMPLEMENTATION_PLAN.md
+README (1).md
+WEBSITE_DESIGN.md
+.claude/skills/

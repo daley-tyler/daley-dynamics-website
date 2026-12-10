@@ -1,0 +1,21 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "site",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["vite", "--host", "127.0.0.1", "--port", "4197", "--strictPort"],
+      "port": 4197
+    },
+    {
+      "name": "production",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["server/index.js", "--production"],
+      "env": {
+        "PORT": "4310",
+        "HOST": "127.0.0.1"
+      },
+      "port": 4310
+    }
+  ]
+}
